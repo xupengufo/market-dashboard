@@ -3,43 +3,43 @@
   "holdings": [
     {
       "symbol": "CIFR",
-      "weight": 0.0867268
-    },
-    {
-      "symbol": "NBIS",
-      "weight": 0.0818424
-    },
-    {
-      "symbol": "CRWV",
-      "weight": 0.0738805
-    },
-    {
-      "symbol": "HUT",
-      "weight": 0.0707345
-    },
-    {
-      "symbol": "KEEL.TO",
-      "weight": 0.0567222
-    },
-    {
-      "symbol": "WULF",
-      "weight": 0.0503553
-    },
-    {
-      "symbol": "HIVE.TO",
-      "weight": 0.048699997
-    },
-    {
-      "symbol": "CORZ",
-      "weight": 0.046865202
+      "weight": 0.091859706
     },
     {
       "symbol": "RIOT",
-      "weight": 0.0456141
+      "weight": 0.0820873
     },
     {
-      "symbol": "CHRN",
-      "weight": 0.0448199
+      "symbol": "HUT",
+      "weight": 0.0819923
+    },
+    {
+      "symbol": "CRWV",
+      "weight": 0.0785997
+    },
+    {
+      "symbol": "WULF",
+      "weight": 0.062571906
+    },
+    {
+      "symbol": "NBIS",
+      "weight": 0.0618435
+    },
+    {
+      "symbol": "CORZ",
+      "weight": 0.053192
+    },
+    {
+      "symbol": "KEEL.TO",
+      "weight": 0.051138803
+    },
+    {
+      "symbol": "MARA",
+      "weight": 0.0453941
+    },
+    {
+      "symbol": "HIVE.TO",
+      "weight": 0.0449065
     }
   ]
 }
